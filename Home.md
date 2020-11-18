@@ -4,6 +4,6 @@
 ### Engine
 ### Models
 ## Resources
-- [Terms and Definitions](terminology)
+- [Glossary](glossary)
 - [Demos](demos)
 - [Tutorials](tutorials)
