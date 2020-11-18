@@ -5,5 +5,4 @@
 ## Models
 # Resources
 - [Glossary](glossary)
-- [Demos](demos)
 - [Tutorials](tutorials)
