@@ -1,3 +1,2 @@
-# Tutorials
-## Python
+# Python
 - [Installing Python](installing-python)
