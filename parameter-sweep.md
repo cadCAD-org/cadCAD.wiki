@@ -1,5 +1,3 @@
-System Model Parameter Sweep
-==
 Parametrization of a System Model configuration that produces multiple configurations.
 
 ##### Set Parameters
