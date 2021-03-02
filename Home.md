@@ -2,7 +2,7 @@
 # Overview
 ## Engine
 ## Scaffolding tool
-* [github.com/cadcad-org/cadcad-cli](Github)
+* [Github Repository](github.com/cadcad-org/cadcad-cli)
 ## Models
 # Resources
 - [Glossary](glossary)
