@@ -13,7 +13,12 @@ One of the primary uses of the CLI is to generate new project scaffolds and boil
 ### External Links
 * [Project Repository](http://github.com/cadcad-org/cadcad-cli)
 
-## Models
+## Models & Simulations
+* [Parameter sweeping](parameter-sweep)
+* [Policy aggregation](policy-aggregation)
+* [Simulation execution](simulation-execution)
+* [System model configuration](system-model-configuration)
+* [System model upgrade guide](system-model-upgrade-guide)
 
 # Resources
 - [Glossary](glossary)
