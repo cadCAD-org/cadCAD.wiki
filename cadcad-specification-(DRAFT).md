@@ -1,4 +1,4 @@
-# The cadCAD specification
+# cadCAD Specification (DRAFT)
 
 Suppose $X$ is some object which has datastructure $\mathcal{X}$, literally anything we can define but in practice we're using json like objects. ($\mathcal{X}$ is really just a space but we're talking about representing that space in a computer)
 
